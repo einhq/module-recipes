@@ -1,6 +1,6 @@
 {
   "sidebar": [
-    { "id": "recipes.list", "section": "main", "label": "Recipes", "icon": "chef-hat", "to": "/recipes", "order": 36, "signedIn": true }
+    { "id": "recipes.list", "section": "browse", "label": "Recipes", "icon": "chef-hat", "to": "/recipes", "order": 60, "signedIn": true }
   ],
   "topbar": [
     {
